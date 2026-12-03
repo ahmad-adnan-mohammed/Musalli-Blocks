@@ -1,0 +1,43 @@
+@import "variables.css";
+
+@import "layouts/sidebar.css";
+
+@import "layouts/topbar.css";
+
+@import url("components/button.css");
+@import "components/card.css";
+
+@import "pages/dashboard.css";
+@import "pages/customers.css";
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+}
+
+body{
+
+font-family:'Inter',sans-serif;
+
+background:var(--bg);
+
+color:var(--text);
+
+}
+
+a{
+
+text-decoration:none;
+
+}
+
+ul{
+
+list-style:none;
+
+}

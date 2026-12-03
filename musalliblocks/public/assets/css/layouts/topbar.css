@@ -1,0 +1,57 @@
+.topbar{
+
+height:80px;
+
+background:#ffffff;
+
+border-radius:18px;
+
+padding:20px 30px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+}
+
+.topbar h3{
+
+margin:0;
+
+font-size:24px;
+
+font-weight:700;
+
+}
+
+.topbar p{
+
+margin:5px 0 0;
+
+color:#6B7280;
+
+}
+
+.topbar-actions{
+
+display:flex;
+
+gap:20px;
+
+font-size:22px;
+
+color:#6B7280;
+
+cursor:pointer;
+
+}
+
+.topbar-actions i:hover{
+
+color:#16A34A;
+
+}

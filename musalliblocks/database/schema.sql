@@ -1,0 +1,4 @@
+-- Current musalli database baseline is supplied separately as musalli_blocks.sql.
+-- Do not import this file over an existing database.
+-- For new invoice/receipt/delivery tables, import migrations/001_documents_and_deliveries.sql
+-- into the existing musalli_blocks database after taking a fresh backup.
